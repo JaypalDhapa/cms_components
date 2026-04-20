@@ -1,0 +1,36 @@
+.container {
+    background-color: #fef2f2; /* bg-red-50 */
+    border: 1px solid #fecaca; /* border-red-200 */
+    color: #991b1b; /* text-red-800 */
+    font-size: 0.875rem; /* text-sm */
+    border-radius: 0.5rem; /* rounded-lg */
+    padding: 1rem; /* p-4 */
+  }
+  
+  .flex {
+    display: flex;
+  }
+  
+  .iconWrapper {
+    flex-shrink: 0; /* shrink-0 */
+  }
+  
+  .icon {
+    flex-shrink: 0; /* shrink-0 */
+    width: 1rem; /* size-4 */
+    height: 1rem;
+    margin-top: 0.125rem; /* mt-0.5 */
+  }
+  
+  .content {
+    margin-inline-start: 1rem; /* ms-4 */
+  }
+  
+  /* Dark mode (same as Tailwind's dark:) */
+  @media (prefers-color-scheme: dark) {
+    .container {
+      background-color: rgba(239, 68, 68, 0.2); /* dark:bg-red-500/20 */
+      border-color: #7f1d1d; /* dark:border-red-900 */
+      color: #f87171; /* dark:text-red-400 */
+    }
+  }

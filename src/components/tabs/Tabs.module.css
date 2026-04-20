@@ -1,0 +1,44 @@
+.container {
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+    font-family: sans-serif;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .header {
+    display: flex;
+    border-bottom: 1px solid #e5e7eb;
+    background: #f9fafb;
+  }
+  
+  .tabButton {
+    flex: 1;
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    font-size: 14px;
+    color: #555;
+    transition: all 0.2s ease;
+  }
+  
+  .tabButton:hover {
+    background: #f3f4f6;
+  }
+  
+  .activeTab {
+    border-bottom: 2px solid #3b82f6;
+    color: #111;
+    font-weight: 600;
+    background: #ffffff;
+  }
+  
+  .content {
+    padding: 16px;
+    font-size: 14px;
+    color: #333;
+  }
