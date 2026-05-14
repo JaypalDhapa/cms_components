@@ -1,0 +1,100 @@
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin: 40px auto;
+    font-family: sans-serif;
+    padding: 0 16px;
+  }
+  
+  /* Step row */
+  .step {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding-bottom: 28px;
+  }
+  
+  /* Vertical line */
+  .step::after {
+    content: "";
+    position: absolute;
+    left: 20px; /* center of bigger circle */
+    top: 44px;
+    width: 3px;
+    height: calc(100% - 44px);
+    background: #e5e7eb;
+  }
+  
+  .step:last-child::after {
+    display: none;
+  }
+  
+  /* Circle (🔥 bigger & nicer) */
+  .circle {
+    min-width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #2d6a4f;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 600;
+    z-index: 1;
+  }
+  
+  /* Content */
+  .content {
+    flex: 1;
+    padding-top: 4px;
+  }
+  
+  .title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 6px;
+  }
+  
+  .description {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+  }
+  
+  /* ========================= */
+  /* 📱 Mobile adjustments */
+  /* ========================= */
+  @media (max-width: 640px) {
+    .container {
+      margin: 20px auto;
+    }
+  
+    .step {
+      gap: 12px;
+      padding-bottom: 18px;
+    }
+  
+    .circle {
+      min-width: 32px;
+      height: 32px;
+      font-size: 13px;
+    }
+  
+    .title {
+      font-size: 17px;
+    }
+  
+    .description {
+      font-size: 15px;
+    }
+  
+    .step::after {
+      left: 14px;
+      top: 32px;
+      height: calc(100% - 32px);
+      width: 2px;
+    }
+  }

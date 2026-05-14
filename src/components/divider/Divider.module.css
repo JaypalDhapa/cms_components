@@ -1,0 +1,27 @@
+.wrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin: 40px 0;
+  }
+
+  .withLabel {
+    gap: 12px;
+  }
+  /* .wrapper:has(.label) {
+    gap: 12px;
+  } */
+  
+  /* 🔥 Advanced gradient line */
+  .line {
+    flex: 1;
+    height: 1px;
+    background:rgb(202, 197, 197);
+  }
+  
+  /* Optional label */
+  .label {
+    font-size: 13px;
+    color: #6b7280;
+    white-space: nowrap;
+  }

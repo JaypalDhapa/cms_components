@@ -1,0 +1,26 @@
+.button {
+    padding: 10px 25px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+  
+    transition: all 0.2s ease;
+  }
+  
+  /* Hover */
+  .button:hover {
+    opacity: 0.9;
+  }
+  
+  /* Active click */
+  .button:active {
+    transform: scale(0.97);
+  }
+  
+  /* Disabled */
+  .button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }

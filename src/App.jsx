@@ -3,78 +3,50 @@ import ErrorAlert from "./components/errorAlert/ErrorAlert";
 import InfoAlert from "./components/infoAlert/InfoAlert";
 import SuccessAlert from "./components/successAlert/SuccessAlert";
 import WarningAlert from "./components/warningAlert/WarningAlert";
+
+import { Tabs } from "./components/tabs/Tabs";
+import { Tab } from "./components/tabs/Tab";
+import { Steps } from "./components/steps/Steps";
+import { Step } from "./components/steps/Step";
+import { Divider } from "./components/divider/Divider";
+import { Highlight } from "./components/Highlight/Highlight";
+import HighlightCard from "./components/highlightCard/HighlightCard";
+import { Button } from "./components/Button/Button";
+
 const App = () => {
   return (
     <div className="container">
-      <InfoAlert>
-        <span className="font-medium">
-          Ensure that these requirements are met:
-        </span>
-        {/* <ul className="mt-2 list-disc list-outside space-y-1 ps-2.5">
-        <li>At least 10 characters (and up to 100 characters)</li>
-        <li>At least one lowercase character</li>
-        <li>Inclusion of at least one special character, e.g., ! @ # ?</li>
-      </ul> */}
-        <br />
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate
-        totam repudiandae iure numquam. Quos vero nulla, sed aut placeat unde
-        eveniet similique accusamus iste incidunt inventore, voluptates,
-        voluptatum totam dolorum. Eligendi fugiat quis, laboriosam libero
-        cupiditate commodi tempora quia dicta incidunt veniam earum velit
-        dolores! Esse dolorum ab, ratione cum, vero facilis placeat distinctio
-        sed quae inventore perferendis optio ad.
-        <DangerAlert>
-          this is DangerAlert
-        </DangerAlert>
-      </InfoAlert>
+ <HighlightCard title={`Important`} type="info">
+  <h1>learn c++</h1>
+  <p>C++ is a popular programming language.</p>
 
-      <SuccessAlert>
-        <span className="font-medium">
-          Ensure that these requirements are met:
-        </span>
-        <br />
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate
-        totam repudiandae iure numquam. Quos vero nulla, sed aut placeat unde
-        eveniet similique accusamus iste incidunt inventore, voluptates,
-        voluptatum totam dolorum. Eligendi fugiat quis, laboriosam libero
-        cupiditate commodi tempora quia dicta incidunt veniam earum velit
-        dolores! Esse dolorum ab, ratione cum, vero facilis placeat distinctio
-        sed quae inventore perferendis optio ad.
-      </SuccessAlert>
+  <p>C++ is used to create computer programs, and is one of the most used language in game development.</p>
+<Steps>
+  <Step title="frst step">
+  we will start from 0
+  </Step>
+</Steps>
+  <Button>Satrt C++</Button>
+ </HighlightCard>
 
-      <WarningAlert>
-        <span className="font-medium">
-          Warning
-        </span>
-        <br />
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate
-        totam repudiandae iure numquam. Quos vero nulla, sed aut placeat unde
-        
-      </WarningAlert>
+<br />
+<br />
+ <DangerAlert>
+  <span>Warning</span>
+  <br />
+  <br />
+  hello everyone int this video we wil talk abote something that compley
+  <br />
+  hello everyone int this video we wil talk abote something that compley
+  hello everyone int this video we wil talk abote something that compley
+ </DangerAlert>
 
-      <DangerAlert>
-      <span className="font-medium">
-          Ensure that these requirements are met:
-        </span>
-        <br />
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate
-        totam repudiandae iure numquam. Quos vero nulla, sed aut placeat unde
-        eveniet similique accusamus iste incidunt inventore, voluptates,
-        voluptatum totam dolorum. Eligendi fugiat quis, laboriosam libero
-        cupiditate commodi tempora quia dicta incidunt veniam earum velit
-        dolores! Esse dolorum ab, ratione cum, vero facilis placeat distinctio
-        sed quae inventore perferendis optio ad.
-      </DangerAlert>
+<Tabs>
+  <Tab label="tab 1"> hello this is tab</Tab>
+  <Tab label="tab 1"> hello this is tab</Tab>
+  <Tab label="tab 1"> hello this is tab</Tab>
+</Tabs>
 
-      <ErrorAlert>
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate
-        totam repudiandae iure numquam. Quos vero nulla, sed aut placeat unde
-        eveniet similique accusamus iste incidunt inventore, voluptates,
-        voluptatum totam dolorum. Eligendi fugiat quis, laboriosam libero
-        cupiditate commodi tempora quia dicta incidunt veniam earum velit
-        dolores! Esse dolorum ab, ratione cum, vero facilis placeat distinctio
-        sed quae inventore perferendis optio ad.
-      </ErrorAlert>
     </div>
   );
 };
